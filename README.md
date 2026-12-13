@@ -40,7 +40,6 @@ An interactive 3-page Power BI dashboard that analyses about 2,200 customers of 
 ## Recommendations
 1. Focus the next campaign on high-income customers and customers without children, the most responsive groups.
 2. Test a different offer or channel for lower-income families, whom current campaigns barely reach.
-3. [One recommendation based on your Page 2 results.]
 
 ## Limitations
 - Income and family situation overlap, so the gaps between groups may partly reflect each other.
