@@ -19,16 +19,15 @@ An interactive 3-page Power BI dashboard that analyses about 2,200 customers of 
 **Calculated columns and measures**
 - Age and Age Group, Income Group, Family Type (with / without children)
 - Total Spend, Spend Segment (Low / Medium / High), Campaigns Accepted, Responded to Campaigns
-- Measures: Total Customers, Campaign Acceptance Rate, Average Spend per Purchase
-- Unpivoted the product and channel columns to compare categories in a single chart
+- Measures (DAX): Total Customers, Campaign Acceptance Rate, Average Spend per Purchase
+- Unpivoted the product and channel columns so all categories can be compared in a single chart
 
 ## Dashboard pages
 | Page | Question | Main visuals |
 |---|---|---|
 | 1. Who are our customers? | Customer profile | KPI cards, spend by age group and income group, family type, slicers |
-| 2. Products and channels | Where does the money come from? | Spend by product, purchases by channel, average spend per purchase by age group |
+| 2. Products and channels | Where does the money come from? | Spend by product category, purchases by channel, average spend per purchase by age group |
 | 3. Who responds? | Campaign response | Acceptance rate by spend segment, family type and income group |
-
 <img width="1322" height="637" alt="image" src="https://github.com/user-attachments/assets/8cb91cf5-133d-49ff-9762-bfaef0aca532" />
 <img width="1315" height="737" alt="image" src="https://github.com/user-attachments/assets/f546e96e-f157-4cc2-ba38-4a3373a22a1c" />
 <img width="1318" height="735" alt="image" src="https://github.com/user-attachments/assets/374ecc50-7d01-430e-a276-7ed3c3d5664d" />
@@ -37,6 +36,7 @@ An interactive 3-page Power BI dashboard that analyses about 2,200 customers of 
 - Only about 30% of customers accepted at least one campaign.
 - Acceptance rises steeply with income: about 79% in the 70k+ group, versus about 7% under 30k.
 - Customers without children accept at about 60%, versus about 18% for customers with children.
+
 ## Recommendations
 1. Focus the next campaign on high-income customers and customers without children, the most responsive groups.
 2. Test a different offer or channel for lower-income families, whom current campaigns barely reach.
@@ -50,5 +50,5 @@ An interactive 3-page Power BI dashboard that analyses about 2,200 customers of 
 Power BI Desktop, Power Query, DAX
 
 ## Files
-- `customer-personality-dashboard.pbix`: the Power BI report
-- `screenshots/`: images of the 3 pages
+- `projet.pbix`: the Power BI report (3 pages)
+
